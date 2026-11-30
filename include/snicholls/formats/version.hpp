@@ -52,7 +52,7 @@
 /// \brief The minor version.
 #define SNICHOLLS_FORMATS_VERSION_MINOR 2
 /// \brief The patch version.
-#define SNICHOLLS_FORMATS_VERSION_PATCH 0
+#define SNICHOLLS_FORMATS_VERSION_PATCH 1
 
 /// \brief A version as one comparable number. \param major Major. \param minor Minor. \param patch Patch.
 #define SNICHOLLS_FORMATS_VERSION_CHECK(major, minor, patch) ((major) * 10000 + (minor) * 100 + (patch))
@@ -76,7 +76,7 @@ struct version
     static constexpr int major = SNICHOLLS_FORMATS_VERSION_MAJOR;   ///< Major.
     static constexpr int minor = SNICHOLLS_FORMATS_VERSION_MINOR;   ///< Minor.
     static constexpr int patch = SNICHOLLS_FORMATS_VERSION_PATCH;   ///< Patch.
-    static constexpr const char* string = "0.2.0";                  ///< "major.minor.patch".
+    static constexpr const char* string = "0.2.1";                  ///< "major.minor.patch".
 };
 } // namespace snicholls::formats
 
