@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.3 - 2026-12-22
+
+core v0.50.0: on snicholls-core v0.50.0, ts-moveables v1.20.2, core-adapters v0.1.10 and tooling v0.3.2, so every copy
+of core in the build is v0.50.0. No change to model-formats itself. Gated on macOS `make test-werror` and CI; `make ubuntu`
+not run for this release.
+
 ## 0.2.2 - 2026-12-15
 
 core v0.35.0: on snicholls-core v0.35.0, ts-moveables v1.19.3, core-adapters v0.1.9 and tooling v0.3.2, so every copy
